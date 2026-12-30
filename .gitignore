@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Служебные файлы Office
+~$*
+
+# Исполняемые файлы
+*.exe
